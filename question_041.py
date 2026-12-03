@@ -1,0 +1,10 @@
+# Question 41
+lst = [10, 20, 30, 40, 50, 60, 70, 80]
+print("List:", lst)
+print("lst[2:5]   :", lst[2:5])
+print("lst[:4]    :", lst[:4])
+print("lst[4:]    :", lst[4:])
+print("lst[::2]   :", lst[::2])
+print("lst[-3:]   :", lst[-3:])
+print("lst[1:-1]  :", lst[1:-1])
+print("lst[::-1]  :", lst[::-1])
